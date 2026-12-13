@@ -18,7 +18,7 @@ This Project testing understanding of transactions and ACID property transaction
 6.	We add a depot (d100, Chicago, 100) in Depot and (p1, d100, 100) in Stock.
 "
 
-**#What out codes do: **
+**What out codes do:**
 1. delet product p1 from Product and Stock
 2.delete depot d1 from Depot and Stock.
 3. update product ID p1 to pp1
@@ -31,5 +31,4 @@ This Project testing understanding of transactions and ACID property transaction
 ** * _Atomicity_:** testing if transactions will be all-or-nothing. If any part fails, the entire transaction is rolled back to keep the database consistent. Using Commit and Abort/Rollback
 **_Consistency_** the database must remain in a valid state before and after a transaction so all Primary keys, foreign keys, and referential integrity constraints.
 **_Isolation:_** All transactions running independent of each other
-
-**_Durability:_**PostgreSQL remains persistent after any and all committed transactions. Ensuring that once a transaction is committed, its changes are permanently saved, even if the system fails. 
+**_Durability:_** PostgreSQL remains persistent after any and all committed transactions. Ensuring that once a transaction is committed, its changes are permanently saved, even if the system fails. 
