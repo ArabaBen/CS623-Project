@@ -18,7 +18,7 @@ This Project testing understanding of transactions and ACID property transaction
 6.	We add a depot (d100, Chicago, 100) in Depot and (p1, d100, 100) in Stock.
 "
 
-**What out codes do:**
+**What these codes do:**
 1. delet product p1 from Product and Stock
 2.delete depot d1 from Depot and Stock.
 3. update product ID p1 to pp1
