@@ -27,8 +27,9 @@ This Project testing understanding of transactions and ACID property transaction
 6.insert a new depot and its stock record
 7. test ACID property of PostgreSQL
 
-**#ACID Impletementd and Tested **
-** * _Atomicity_:** testing if transactions will be all-or-nothing. If any part fails, the entire transaction is rolled back to keep the database consistent. Using Commit and Abort/Rollback
-**_Consistency_** the database must remain in a valid state before and after a transaction so all Primary keys, foreign keys, and referential integrity constraints.
-**_Isolation:_** All transactions running independent of each other
-**_Durability:_** PostgreSQL remains persistent after any and all committed transactions. Ensuring that once a transaction is committed, its changes are permanently saved, even if the system fails. 
+**ACID Impletementd and Tested:**
+
+1. **_Atomicity_:** testing if transactions will be all-or-nothing. If any part fails, the entire transaction is rolled back to keep the database consistent. Using Commit and Abort/Rollback
+2. **_Consistency_** the database must remain in a valid state before and after a transaction so all Primary keys, foreign keys, and referential integrity constraints.
+3. **_Isolation:_** All transactions running independent of each other
+4. **_Durability:_** PostgreSQL remains persistent after any and all committed transactions. Ensuring that once a transaction is committed, its changes are permanently saved, even if the system fails. 
