@@ -4,9 +4,9 @@ CS623 DATABASE MANAGEMENT SYSTEM FINAL PROJECT FOR FALL2026:
 This Project testing understanding of transactions and ACID property transactions using Python and PostgreSQL. This repository contains sample transaction datasets including a ACID rollback test. Reactive constraints are also implemented using ON DELETE CASCADE and ON UPDATE CASCADE
 
 **Tools:**
-*Python (Sypder ide)
-*pgAdmin4 
-*PostgreSQL
+* Python (Sypder ide)
+* pgAdmin4 
+* PostgreSQL
 
 **Project Overview Tasks: from project docx**
 "This is the list of transactions to be implemented:
